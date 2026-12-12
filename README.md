@@ -24,10 +24,9 @@ convention, set the seed and the number of random cases, and watch which rules
 fire. Both read the same `src/spec.ts` and `mutation/mutants.ts`, so neither
 can drift away from the other.
 
-How it was made: I built this project with an AI coding assistant, which wrote
-the code, the tests and the five broken versions. I ran the ten chat runs in
-[LLM-written tests](#llm-written-tests) myself, in the ChatGPT and Claude chat
-apps. Claude Code ran the buggy-code runs at my request.
+How the runs were made: the ten chat runs in
+[LLM-written tests](#llm-written-tests) were done in the ChatGPT and Claude chat
+apps, and the buggy-code runs used Claude Code as the agent.
 
 ---
 
